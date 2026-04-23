@@ -1,0 +1,8 @@
+pyaudio
+openwakeword
+numpy
+SpeechRecognition
+groq
+edge-tts
+pydub
+python-dotenv
